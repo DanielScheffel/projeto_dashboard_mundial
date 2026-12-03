@@ -34,38 +34,25 @@ df_filtrado = df_investimento.copy()
 
 if not df_investimento.empty:
 
-    col1, col2 = st.columns(2)
+    # Filtro de países
+    paises = st.multiselect(
+        "Selecione os países:",
+        options=sorted(df_investimento["Pais"].unique()),
+        default=sorted(df_investimento["Pais"].unique())
+    )
 
-    with col1:
-        paises = st.multiselect(
-            "Selecione os países:",
-            options=sorted(df_investimento["Pais"].unique()),
-            default=sorted(df_investimento["Pais"].unique())
-        )
-
-    with col2:
-        anos = sorted(df_investimento["Ano"].unique())
-
-        periodo = st.slider(
-            "Selecione o período:",
-            min_value=int(min(anos)),
-            max_value=int(max(anos)),
-            value=(int(min(anos)), int(max(anos)))
-        )
-
-    # Aplicar filtros
+    # Aplicar filtro de países
     df_filtrado = df_investimento[
-        (df_investimento["Pais"].isin(paises)) &
-        (df_investimento["Ano"].between(periodo[0], periodo[1]))
-    ]
+        df_investimento["Pais"].isin(paises)
+    ].copy()
 
     st.divider()
 
-    
 st.subheader("Comparação do investimento por país")
 
 if not df_filtrado.empty:
 
+    # Único filtro de ano
     ano_selecionado = st.select_slider(
         "Escolha o ano para comparação:",
         options=sorted(df_filtrado["Ano"].unique())
