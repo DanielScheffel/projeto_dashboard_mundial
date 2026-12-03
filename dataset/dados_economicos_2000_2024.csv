@@ -1,0 +1,1201 @@
+Pais,Codigo_Pais,Indicador,Ano,Valor
+Argentina,ARG,Exportações,2000,10.986375232557627
+Argentina,ARG,Investimento estrangeiro direto,2000,3.665790595353791
+Argentina,ARG,PIB,2000,284203750000.0
+Argentina,ARG,PIB per capita,2000,7637.014892036284
+Argentina,ARG,RNB per capita,2000,7400.0
+Argentina,ARG,Inflação,2000,
+Argentina,ARG,Comércio internacional,2000,22.622444777734284
+Argentina,ARG,Desemprego,2000,15.0
+Brasil,BRA,Exportações,2000,10.188048004379477
+Brasil,BRA,Investimento estrangeiro direto,2000,5.033916805283141
+Brasil,BRA,PIB,2000,655448231983.5271
+Brasil,BRA,PIB per capita,2000,3766.548114660316
+Brasil,BRA,RNB per capita,2000,3950.0
+Brasil,BRA,Inflação,2000,7.04414105947265
+Brasil,BRA,Comércio internacional,2000,22.639761356794075
+Brasil,BRA,Desemprego,2000,10.889
+China,CHN,Exportações,2000,20.68159936329305
+China,CHN,Investimento estrangeiro direto,2000,3.4398472531571853
+China,CHN,PIB,2000,1223754919971.048
+China,CHN,PIB per capita,2000,969.1995136962868
+China,CHN,RNB per capita,2000,950.0
+China,CHN,Inflação,2000,0.347811226864586
+China,CHN,Comércio internacional,2000,39.01094247749984
+China,CHN,Desemprego,2000,3.26
+Alemanha,DEU,Exportações,2000,29.68065324981453
+Alemanha,DEU,Investimento estrangeiro direto,2000,12.60853230423046
+Alemanha,DEU,PIB,2000,1966980701145.1023
+Alemanha,DEU,PIB per capita,2000,23925.855990199118
+Alemanha,DEU,RNB per capita,2000,26380.0
+Alemanha,DEU,Inflação,2000,1.44026838719741
+Alemanha,DEU,Comércio internacional,2000,59.19559929754045
+Alemanha,DEU,Desemprego,2000,7.917
+Japão,JPN,Exportações,2000,10.309888869013836
+Japão,JPN,Investimento estrangeiro direto,2000,0.211966659175493
+Japão,JPN,PIB,2000,5042381838343.44
+Japão,JPN,PIB per capita,2000,39752.93739775502
+Japão,JPN,RNB per capita,2000,37330.0
+Japão,JPN,Inflação,2000,-0.676578683595175
+Japão,JPN,Comércio internacional,2000,19.27519365293889
+Japão,JPN,Desemprego,2000,4.748
+Estados Unidos,USA,Exportações,2000,10.69277272979134
+Estados Unidos,USA,Investimento estrangeiro direto,2000,3.40578123865959
+Estados Unidos,USA,PIB,2000,10250952000000.0
+Estados Unidos,USA,PIB per capita,2000,36329.97025957508
+Estados Unidos,USA,RNB per capita,2000,35960.0
+Estados Unidos,USA,Inflação,2000,3.37685727149929
+Estados Unidos,USA,Comércio internacional,2000,25.10298555685365
+Estados Unidos,USA,Desemprego,2000,3.992
+Argentina,ARG,Exportações,2001,11.5790080825317
+Argentina,ARG,Investimento estrangeiro direto,2001,0.8061641347593484
+Argentina,ARG,PIB,2001,268696750000.0
+Argentina,ARG,PIB per capita,2001,7141.475076628263
+Argentina,ARG,RNB per capita,2001,6930.0
+Argentina,ARG,Inflação,2001,
+Argentina,ARG,Comércio internacional,2001,21.85225545154528
+Argentina,ARG,Desemprego,2001,17.32
+Brasil,BRA,Exportações,2001,12.37171066993
+Brasil,BRA,Investimento estrangeiro direto,2001,4.147593773983849
+Brasil,BRA,PIB,2001,559983634798.9812
+Brasil,BRA,PIB per capita,2001,3176.289357475236
+Brasil,BRA,RNB per capita,2001,3370.0
+Brasil,BRA,Inflação,2001,6.84035902487523
+Brasil,BRA,Comércio internacional,2001,26.93628502206404
+Brasil,BRA,Desemprego,2001,10.649
+China,CHN,Exportações,2001,20.0776873829946
+China,CHN,Investimento estrangeiro direto,2001,3.472452355789592
+China,CHN,PIB,2001,1355036590251.524
+China,CHN,PIB per capita,2001,1065.4059757451932
+China,CHN,RNB per capita,2001,1020.0
+China,CHN,Inflação,2001,0.719125609120113
+China,CHN,Comércio internacional,2001,38.082646951833446
+China,CHN,Desemprego,2001,3.8
+Alemanha,DEU,Exportações,2001,30.56041138130656
+Alemanha,DEU,Investimento estrangeiro direto,2001,2.8961085366277097
+Alemanha,DEU,PIB,2001,1966381496641.7344
+Alemanha,DEU,PIB per capita,2001,23878.36414716509
+Alemanha,DEU,RNB per capita,2001,24990.0
+Alemanha,DEU,Inflação,2001,1.98385731334471
+Alemanha,DEU,Comércio internacional,2001,59.55928636821177
+Alemanha,DEU,Desemprego,2001,7.773
+Japão,JPN,Exportações,2001,9.931325281550404
+Japão,JPN,Investimento estrangeiro direto,2001,0.1109768781463133
+Japão,JPN,PIB,2001,4438792748062.396
+Japão,JPN,PIB per capita,2001,34910.16640368698
+Japão,JPN,RNB per capita,2001,37890.0
+Japão,JPN,Inflação,2001,-0.740055504162737
+Japão,JPN,Comércio internacional,2001,19.277230380452675
+Japão,JPN,Desemprego,2001,5.02
+Estados Unidos,USA,Exportações,2001,9.703448208733963
+Estados Unidos,USA,Investimento estrangeiro direto,2001,1.6300997672541555
+Estados Unidos,USA,PIB,2001,10581929000000.0
+Estados Unidos,USA,PIB per capita,2001,37133.6203973517
+Estados Unidos,USA,RNB per capita,2001,36710.0
+Estados Unidos,USA,Inflação,2001,2.82617111885407
+Estados Unidos,USA,Comércio internacional,2001,22.967183015497454
+Estados Unidos,USA,Desemprego,2001,4.731
+Argentina,ARG,Exportações,2002,28.38259699916821
+Argentina,ARG,Investimento estrangeiro direto,2002,2.198958195022074
+Argentina,ARG,PIB,2002,97724004251.8602
+Argentina,ARG,PIB per capita,2002,2569.699635191236
+Argentina,ARG,RNB per capita,2002,4010.0
+Argentina,ARG,Inflação,2002,
+Argentina,ARG,Comércio internacional,2002,41.75272435856421
+Argentina,ARG,Desemprego,2002,19.59
+Brasil,BRA,Exportações,2002,14.230590271377547
+Brasil,BRA,Investimento estrangeiro direto,2002,3.2535806127152687
+Brasil,BRA,PIB,2002,509795273806.7151
+Brasil,BRA,PIB per capita,2002,2855.9401888576867
+Brasil,BRA,RNB per capita,2002,3120.0
+Brasil,BRA,Inflação,2002,8.45016437708331
+Brasil,BRA,Comércio internacional,2002,27.618357402230934
+Brasil,BRA,Desemprego,2002,10.641
+China,CHN,Exportações,2002,22.35182337158076
+China,CHN,Investimento estrangeiro direto,2002,3.5624141826392832
+China,CHN,PIB,2002,1489821682050.541
+China,CHN,PIB per capita,2002,1163.5595767342556
+China,CHN,RNB per capita,2002,1130.0
+China,CHN,Inflação,2002,-0.731970902350243
+China,CHN,Comércio internacional,2002,42.19444233874128
+China,CHN,Desemprego,2002,4.24
+Alemanha,DEU,Exportações,2002,31.19045048934945
+Alemanha,DEU,Investimento estrangeiro direto,2002,2.438613714321049
+Alemanha,DEU,PIB,2002,2102350798305.886
+Alemanha,DEU,PIB per capita,2002,25486.59420087475
+Alemanha,DEU,RNB per capita,2002,23920.0
+Alemanha,DEU,Inflação,2002,1.42080615551526
+Alemanha,DEU,Comércio internacional,2002,58.332568724812894
+Alemanha,DEU,Desemprego,2002,8.482
+Japão,JPN,Exportações,2002,10.694117929911636
+Japão,JPN,Investimento estrangeiro direto,2002,0.2721977906653936
+Japão,JPN,PIB,2002,4245946980572.303
+Japão,JPN,PIB per capita,2002,33315.9165174962
+Japão,JPN,RNB per capita,2002,35880.0
+Japão,JPN,Inflação,2002,-0.92349402694232
+Japão,JPN,Comércio internacional,2002,20.14324815530246
+Japão,JPN,Desemprego,2002,5.386
+Estados Unidos,USA,Exportações,2002,9.13138565379718
+Estados Unidos,USA,Investimento estrangeiro direto,2002,1.0161396520191766
+Estados Unidos,USA,PIB,2002,10929108000000.0
+Estados Unidos,USA,PIB per capita,2002,37997.7424300242
+Estados Unidos,USA,RNB per capita,2002,37320.0
+Estados Unidos,USA,Inflação,2002,1.58603162650601
+Estados Unidos,USA,Comércio internacional,2002,22.286384213606453
+Estados Unidos,USA,Desemprego,2002,5.783
+Argentina,ARG,Exportações,2003,25.93094292642245
+Argentina,ARG,Investimento estrangeiro direto,2003,1.2948108688394413
+Argentina,ARG,PIB,2003,127586973492.17664
+Argentina,ARG,PIB per capita,2003,3320.477751339027
+Argentina,ARG,RNB per capita,2003,3620.0
+Argentina,ARG,Inflação,2003,
+Argentina,ARG,Comércio internacional,2003,40.64474803110855
+Argentina,ARG,Desemprego,2003,15.36
+Brasil,BRA,Exportações,2003,15.18078370868613
+Brasil,BRA,Investimento estrangeiro direto,2003,1.813400524393043
+Brasil,BRA,PIB,2003,558233745651.8737
+Brasil,BRA,PIB per capita,2003,3090.607009745496
+Brasil,BRA,RNB per capita,2003,3010.0
+Brasil,BRA,Inflação,2003,14.7149197228147
+Brasil,BRA,Comércio internacional,2003,28.140384723159283
+Brasil,BRA,Desemprego,2003,11.168
+China,CHN,Exportações,2003,26.602373851451134
+China,CHN,Investimento estrangeiro direto,2003,3.4384953773121127
+China,CHN,PIB,2003,1683903309843.8486
+China,CHN,PIB per capita,2003,1306.9724540855702
+China,CHN,RNB per capita,2003,1300.0
+China,CHN,Inflação,2003,1.12760348729637
+China,CHN,Comércio internacional,2003,51.07748013018031
+China,CHN,Desemprego,2003,4.58
+Alemanha,DEU,Exportações,2003,31.26784510958091
+Alemanha,DEU,Investimento estrangeiro direto,2003,2.580231017477198
+Alemanha,DEU,PIB,2003,2534715518349.014
+Alemanha,DEU,PIB per capita,2003,30711.102251133085
+Alemanha,DEU,RNB per capita,2003,26470.0
+Alemanha,DEU,Inflação,2003,1.03422218628562
+Alemanha,DEU,Comércio internacional,2003,58.91454429425074
+Alemanha,DEU,Desemprego,2003,9.779
+Japão,JPN,Exportações,2003,11.330792713402456
+Japão,JPN,Investimento estrangeiro direto,2003,0.1917940762371431
+Japão,JPN,PIB,2003,4573413206709.019
+Japão,JPN,PIB per capita,2003,35808.68167923878
+Japão,JPN,RNB per capita,2003,36120.0
+Japão,JPN,Inflação,2003,-0.256541816316024
+Japão,JPN,Comércio internacional,2003,21.075011910334705
+Japão,JPN,Desemprego,2003,5.251
+Estados Unidos,USA,Exportações,2003,9.035652405413543
+Estados Unidos,USA,Investimento estrangeiro direto,2003,1.0221840098808967
+Estados Unidos,USA,PIB,2003,11456450000000.0
+Estados Unidos,USA,PIB per capita,2003,39490.30239031761
+Estados Unidos,USA,RNB per capita,2003,39770.0
+Estados Unidos,USA,Inflação,2003,2.27009497336114
+Estados Unidos,USA,Comércio internacional,2003,22.6272972866813
+Estados Unidos,USA,Desemprego,2003,5.989
+Argentina,ARG,Exportações,2004,23.84761942398915
+Argentina,ARG,Investimento estrangeiro direto,2004,2.505017516409696
+Argentina,ARG,PIB,2004,164657930452.78662
+Argentina,ARG,PIB per capita,2004,4242.020990894215
+Argentina,ARG,RNB per capita,2004,3340.0
+Argentina,ARG,Inflação,2004,
+Argentina,ARG,Comércio internacional,2004,40.69264610894695
+Argentina,ARG,Desemprego,2004,13.522
+Brasil,BRA,Exportações,2004,16.545761511935275
+Brasil,BRA,Investimento estrangeiro direto,2004,2.71353166307823
+Brasil,BRA,PIB,2004,669289424806.307
+Brasil,BRA,PIB per capita,2004,3663.823188064
+Brasil,BRA,RNB per capita,2004,3370.0
+Brasil,BRA,Inflação,2004,6.59718509985963
+Brasil,BRA,Comércio internacional,2004,29.678252478753546
+Brasil,BRA,Desemprego,2004,10.072
+China,CHN,Exportações,2004,30.60971624644044
+China,CHN,Investimento estrangeiro direto,2004,3.4329901509291285
+China,CHN,PIB,2004,1984196551300.436
+China,CHN,PIB per capita,2004,1530.927262157233
+China,CHN,RNB per capita,2004,1530.0
+China,CHN,Inflação,2004,3.82463743108159
+China,CHN,Comércio internacional,2004,58.64033404084389
+China,CHN,Desemprego,2004,4.49
+Alemanha,DEU,Exportações,2004,33.935212643477655
+Alemanha,DEU,Investimento estrangeiro direto,2004,-0.715503012520614
+Alemanha,DEU,PIB,2004,2852317768061.784
+Alemanha,DEU,PIB per capita,2004,34566.73591437353
+Alemanha,DEU,RNB per capita,2004,32080.0
+Alemanha,DEU,Inflação,2004,1.66573696655991
+Alemanha,DEU,Comércio internacional,2004,62.90649094651641
+Alemanha,DEU,Desemprego,2004,10.727
+Japão,JPN,Exportações,2004,12.660808579175924
+Japão,JPN,Investimento estrangeiro direto,2004,0.1523418160049886
+Japão,JPN,PIB,2004,4941485123806.531
+Japão,JPN,PIB per capita,2004,38677.57080647875
+Japão,JPN,RNB per capita,2004,39430.0
+Japão,JPN,Inflação,2004,-0.0085733882031027
+Japão,JPN,Comércio internacional,2004,23.432418545693213
+Japão,JPN,Desemprego,2004,4.734
+Estados Unidos,USA,Exportações,2004,9.62874787307988
+Estados Unidos,USA,Investimento estrangeiro direto,2004,1.7486909434865412
+Estados Unidos,USA,PIB,2004,12217196000000.0
+Estados Unidos,USA,PIB per capita,2004,41724.64119826138
+Estados Unidos,USA,RNB per capita,2004,43520.0
+Estados Unidos,USA,Inflação,2004,2.67723669309171
+Estados Unidos,USA,Comércio internacional,2004,24.448056657190406
+Estados Unidos,USA,Desemprego,2004,5.529
+Argentina,ARG,Exportações,2005,23.24587673385756
+Argentina,ARG,Investimento estrangeiro direto,2005,2.649354414521665
+Argentina,ARG,PIB,2005,198737095012.28165
+Argentina,ARG,PIB per capita,2005,5067.653422932756
+Argentina,ARG,RNB per capita,2005,4230.0
+Argentina,ARG,Inflação,2005,
+Argentina,ARG,Comércio internacional,2005,40.55127097062381
+Argentina,ARG,Desemprego,2005,11.506
+Brasil,BRA,Exportações,2005,15.243829266562347
+Brasil,BRA,Investimento estrangeiro direto,2005,1.733893546027185
+Brasil,BRA,PIB,2005,891633839894.1829
+Brasil,BRA,PIB per capita,2005,4827.781730747141
+Brasil,BRA,RNB per capita,2005,4030.0
+Brasil,BRA,Inflação,2005,6.86953720898964
+Brasil,BRA,Comércio internacional,2005,27.086795204331462
+Brasil,BRA,Desemprego,2005,10.551
+China,CHN,Exportações,2005,33.36879774989219
+China,CHN,Investimento estrangeiro direto,2005,4.492185090124669
+China,CHN,PIB,2005,2317551298052.052
+China,CHN,PIB per capita,2005,1777.644968284641
+China,CHN,RNB per capita,2005,1790.0
+China,CHN,Inflação,2005,1.7764140766757
+China,CHN,Comércio internacional,2005,61.36007494082367
+China,CHN,Desemprego,2005,4.52
+Alemanha,DEU,Exportações,2005,35.95314979081657
+Alemanha,DEU,Investimento estrangeiro direto,2005,2.067993914084938
+Alemanha,DEU,PIB,2005,2893393187361.866
+Alemanha,DEU,PIB per capita,2005,35084.43635462689
+Alemanha,DEU,RNB per capita,2005,36310.0
+Alemanha,DEU,Inflação,2005,1.54691114751328
+Alemanha,DEU,Comércio internacional,2005,66.95310249343211
+Alemanha,DEU,Desemprego,2005,11.193
+Japão,JPN,Exportações,2005,13.689361002126594
+Japão,JPN,Investimento estrangeiro direto,2005,0.1119772756015452
+Japão,JPN,PIB,2005,4875648486366.136
+Japão,JPN,PIB per capita,2005,38158.67582639631
+Japão,JPN,RNB per capita,2005,41690.0
+Japão,JPN,Inflação,2005,-0.28294606876439
+Japão,JPN,Comércio internacional,2005,25.99092792283822
+Japão,JPN,Desemprego,2005,4.446
+Estados Unidos,USA,Exportações,2005,9.98205641037558
+Estados Unidos,USA,Investimento estrangeiro direto,2005,1.0916623163220864
+Estados Unidos,USA,PIB,2005,13039197000000.0
+Estados Unidos,USA,PIB per capita,2005,44123.39964700257
+Estados Unidos,USA,RNB per capita,2005,46190.0
+Estados Unidos,USA,Inflação,2005,3.3927468454955
+Estados Unidos,USA,Comércio internacional,2005,25.638557343676915
+Estados Unidos,USA,Desemprego,2005,5.084
+Argentina,ARG,Exportações,2006,23.026694603811517
+Argentina,ARG,Investimento estrangeiro direto,2006,2.3810685448962774
+Argentina,ARG,PIB,2006,232557260817.3077
+Argentina,ARG,PIB per capita,2006,5869.380289702044
+Argentina,ARG,RNB per capita,2006,5440.0
+Argentina,ARG,Inflação,2006,
+Argentina,ARG,Comércio internacional,2006,40.43347987191512
+Argentina,ARG,Desemprego,2006,10.078
+Brasil,BRA,Exportações,2006,14.37431630388007
+Brasil,BRA,Investimento estrangeiro direto,2006,1.7531257036260028
+Brasil,BRA,PIB,2006,1107626541434.92
+Brasil,BRA,PIB per capita,2006,5934.144709249681
+Brasil,BRA,RNB per capita,2006,4890.0
+Brasil,BRA,Inflação,2006,4.18356812896909
+Brasil,BRA,Comércio internacional,2006,26.04169989179001
+Brasil,BRA,Desemprego,2006,9.692
+China,CHN,Exportações,2006,35.52684686817009
+China,CHN,Investimento estrangeiro direto,2006,4.44499743873593
+China,CHN,PIB,2006,2791498472804.3286
+China,CHN,PIB per capita,2006,2129.256969996132
+China,CHN,RNB per capita,2006,2090.0
+China,CHN,Inflação,2006,1.64943099455859
+China,CHN,Comércio internacional,2006,63.569579862162726
+China,CHN,Desemprego,2006,4.43
+Alemanha,DEU,Exportações,2006,38.96944991715372
+Alemanha,DEU,Investimento estrangeiro direto,2006,2.870495616496481
+Alemanha,DEU,PIB,2006,3046308753670.584
+Alemanha,DEU,PIB per capita,2006,36980.33499489538
+Alemanha,DEU,RNB per capita,2006,38890.0
+Alemanha,DEU,Inflação,2006,1.57742642840563
+Alemanha,DEU,Comércio internacional,2006,72.7591934646234
+Alemanha,DEU,Desemprego,2006,10.277
+Japão,JPN,Exportações,2006,15.499198987727675
+Japão,JPN,Investimento estrangeiro direto,2006,-0.051567972180172
+Japão,JPN,PIB,2006,4648058930707.235
+Japão,JPN,PIB per capita,2006,36354.42716463494
+Japão,JPN,RNB per capita,2006,41030.0
+Japão,JPN,Inflação,2006,0.249355116079084
+Japão,JPN,Comércio internacional,2006,29.71487292948502
+Japão,JPN,Desemprego,2006,4.192
+Estados Unidos,USA,Exportações,2006,10.641389509223028
+Estados Unidos,USA,Investimento estrangeiro direto,2006,2.16033590475335
+Estados Unidos,USA,PIB,2006,13815583000000.0
+Estados Unidos,USA,PIB per capita,2006,46301.98764855189
+Estados Unidos,USA,RNB per capita,2006,47850.0
+Estados Unidos,USA,Inflação,2006,3.22594410070404
+Estados Unidos,USA,Comércio internacional,2006,26.975285805890348
+Estados Unidos,USA,Desemprego,2006,4.623
+Argentina,ARG,Exportações,2007,22.66275031150658
+Argentina,ARG,Investimento estrangeiro direto,2007,2.2512942356836088
+Argentina,ARG,PIB,2007,287530508430.568
+Argentina,ARG,PIB per capita,2007,7185.251551470267
+Argentina,ARG,RNB per capita,2007,6460.0
+Argentina,ARG,Inflação,2007,
+Argentina,ARG,Comércio internacional,2007,40.94517061857098
+Argentina,ARG,Desemprego,2007,8.47
+Brasil,BRA,Exportações,2007,13.327675104078878
+Brasil,BRA,Investimento estrangeiro direto,2007,3.19082601308524
+Brasil,BRA,PIB,2007,1397114486368.665
+Brasil,BRA,PIB per capita,2007,7409.69130673473
+Brasil,BRA,RNB per capita,2007,6240.0
+Brasil,BRA,Inflação,2007,3.64127299102652
+Brasil,BRA,Comércio internacional,2007,25.292611375539405
+Brasil,BRA,Desemprego,2007,9.28
+China,CHN,Exportações,2007,34.90669561946486
+China,CHN,Investimento estrangeiro direto,2007,4.335375002369169
+China,CHN,PIB,2007,3604055822571.6304
+China,CHN,PIB per capita,2007,2734.727098776927
+China,CHN,RNB per capita,2007,2550.0
+China,CHN,Inflação,2007,4.81676767378834
+China,CHN,Comércio internacional,2007,61.26646400061758
+China,CHN,Desemprego,2007,4.35
+Alemanha,DEU,Exportações,2007,40.63680562657834
+Alemanha,DEU,Investimento estrangeiro direto,2007,1.4594247021416995
+Alemanha,DEU,PIB,2007,3484056680854.913
+Alemanha,DEU,PIB per capita,2007,42350.92172114887
+Alemanha,DEU,RNB per capita,2007,41130.0
+Alemanha,DEU,Inflação,2007,2.2983440070095
+Alemanha,DEU,Comércio internacional,2007,74.8838416816798
+Alemanha,DEU,Desemprego,2007,8.732
+Japão,JPN,Exportações,2007,17.11908692914479
+Japão,JPN,Investimento estrangeiro direto,2007,0.4677350728889922
+Japão,JPN,PIB,2007,4624670179654.957
+Japão,JPN,PIB per capita,2007,36129.95351329253
+Japão,JPN,RNB per capita,2007,39770.0
+Japão,JPN,Inflação,2007,0.0600394544986689
+Japão,JPN,Comércio internacional,2007,32.49572002627389
+Japão,JPN,Desemprego,2007,3.888
+Estados Unidos,USA,Exportações,2007,11.46378929501456
+Estados Unidos,USA,Investimento estrangeiro direto,2007,2.394690756564012
+Estados Unidos,USA,PIB,2007,14474228000000.0
+Estados Unidos,USA,PIB per capita,2007,48050.22741219505
+Estados Unidos,USA,RNB per capita,2007,48530.0
+Estados Unidos,USA,Inflação,2007,2.85267248150138
+Estados Unidos,USA,Comércio internacional,2007,28.012015563109827
+Estados Unidos,USA,Desemprego,2007,4.622
+Argentina,ARG,Exportações,2008,22.06090038262424
+Argentina,ARG,Investimento estrangeiro direto,2008,2.689900965070933
+Argentina,ARG,PIB,2008,361558037110.41925
+Argentina,ARG,PIB per capita,2008,8944.1102657357
+Argentina,ARG,RNB per capita,2008,7600.0
+Argentina,ARG,Inflação,2008,
+Argentina,ARG,Comércio internacional,2008,40.40267337903824
+Argentina,ARG,Desemprego,2008,7.837
+Brasil,BRA,Exportações,2008,13.534000512838707
+Brasil,BRA,Investimento estrangeiro direto,2008,2.9906094692290264
+Brasil,BRA,PIB,2008,1695855083497.5215
+Brasil,BRA,PIB per capita,2008,8908.331765386483
+Brasil,BRA,RNB per capita,2008,7680.0
+Brasil,BRA,Inflação,2008,5.67859390284168
+Brasil,BRA,Comércio internacional,2008,27.25756941735604
+Brasil,BRA,Desemprego,2008,8.268
+China,CHN,Exportações,2008,32.09251360214302
+China,CHN,Investimento estrangeiro direto,2008,3.6752071750632513
+China,CHN,PIB,2008,4667346414521.947
+China,CHN,PIB per capita,2008,3523.44302065213
+China,CHN,RNB per capita,2008,3140.0
+China,CHN,Inflação,2008,5.92525137041091
+China,CHN,Comércio internacional,2008,56.71113300032092
+China,CHN,Desemprego,2008,4.59
+Alemanha,DEU,Exportações,2008,40.94887381820429
+Alemanha,DEU,Investimento estrangeiro direto,2008,0.8128447568370701
+Alemanha,DEU,PIB,2008,3808197720124.999
+Alemanha,DEU,PIB per capita,2008,46379.16479534788
+Alemanha,DEU,RNB per capita,2008,44360.0
+Alemanha,DEU,Inflação,2008,2.62837981637219
+Alemanha,DEU,Comércio internacional,2008,76.11316659457455
+Alemanha,DEU,Desemprego,2008,7.508
+Japão,JPN,Exportações,2008,17.055081845988624
+Japão,JPN,Investimento estrangeiro direto,2008,0.4772074494494932
+Japão,JPN,PIB,2008,5160197175876.432
+Japão,JPN,PIB per capita,2008,40294.20813097016
+Japão,JPN,RNB per capita,2008,39820.0
+Japão,JPN,Inflação,2008,1.3800788616492
+Japão,JPN,Comércio internacional,2008,33.77380260891706
+Japão,JPN,Desemprego,2008,4.002
+Estados Unidos,USA,Exportações,2008,12.425843924608095
+Estados Unidos,USA,Investimento estrangeiro direto,2008,2.3093783814635502
+Estados Unidos,USA,PIB,2008,14769862000000.0
+Estados Unidos,USA,PIB per capita,2008,48570.05942696015
+Estados Unidos,USA,RNB per capita,2008,49110.0
+Estados Unidos,USA,Inflação,2008,3.83910029665099
+Estados Unidos,USA,Comércio internacional,2008,29.867787525706063
+Estados Unidos,USA,Desemprego,2008,5.784
+Argentina,ARG,Exportações,2009,19.56098505608181
+Argentina,ARG,Investimento estrangeiro direto,2009,1.206439226475663
+Argentina,ARG,PIB,2009,332976484577.6189
+Argentina,ARG,PIB per capita,2009,8150.235270282207
+Argentina,ARG,RNB per capita,2009,7720.0
+Argentina,ARG,Inflação,2009,
+Argentina,ARG,Comércio internacional,2009,34.05712690548787
+Argentina,ARG,Desemprego,2009,8.645
+Brasil,BRA,Exportações,2009,10.85137113474909
+Brasil,BRA,Investimento estrangeiro direto,2009,1.8884822409572368
+Brasil,BRA,PIB,2009,1666996438581.4343
+Brasil,BRA,PIB per capita,2009,8678.6592244676
+Brasil,BRA,RNB per capita,2009,8400.0
+Brasil,BRA,Inflação,2009,4.88803479876798
+Brasil,BRA,Comércio internacional,2009,22.10597560603325
+Brasil,BRA,Desemprego,2009,9.419
+China,CHN,Exportações,2009,24.330771812540306
+China,CHN,Investimento estrangeiro direto,2009,2.5253898433425443
+China,CHN,PIB,2009,5189577094997.582
+China,CHN,PIB per capita,2009,3898.244591588106
+China,CHN,RNB per capita,2009,3740.0
+China,CHN,Inflação,2009,-0.728165250932898
+China,CHN,Comércio internacional,2009,44.41976443311194
+China,CHN,Desemprego,2009,4.72
+Alemanha,DEU,Exportações,2009,35.454516293299434
+Alemanha,DEU,Investimento estrangeiro direto,2009,1.6300467112768704
+Alemanha,DEU,PIB,2009,3478545516683.592
+Alemanha,DEU,PIB per capita,2009,42471.88686252258
+Alemanha,DEU,RNB per capita,2009,44470.0
+Alemanha,DEU,Inflação,2009,0.312739007368446
+Alemanha,DEU,Comércio internacional,2009,66.13912757571262
+Alemanha,DEU,Desemprego,2009,7.88
+Japão,JPN,Exportações,2009,12.308472996627495
+Japão,JPN,Investimento estrangeiro direto,2009,0.2290989013114572
+Japão,JPN,PIB,2009,5336765697589.294
+Japão,JPN,PIB per capita,2009,41678.17830631951
+Japão,JPN,RNB per capita,2009,39540.0
+Japão,JPN,Inflação,2009,-1.35283672951718
+Japão,JPN,Comércio internacional,2009,24.1730393019729
+Japão,JPN,Desemprego,2009,5.068
+Estados Unidos,USA,Exportações,2009,10.932219059353711
+Estados Unidos,USA,Investimento estrangeiro direto,2009,1.11260018343609
+Estados Unidos,USA,PIB,2009,14478067000000.0
+Estados Unidos,USA,PIB per capita,2009,47194.95008938721
+Estados Unidos,USA,RNB per capita,2009,47910.0
+Estados Unidos,USA,Inflação,2009,-0.355546266299747
+Estados Unidos,USA,Comércio internacional,2009,24.759527635837024
+Estados Unidos,USA,Desemprego,2009,9.254
+Argentina,ARG,Exportações,2010,18.933823405370887
+Argentina,ARG,Investimento estrangeiro direto,2010,2.675161718865346
+Argentina,ARG,PIB,2010,423627422092.4897
+Argentina,ARG,PIB per capita,2010,10260.13131082542
+Argentina,ARG,RNB per capita,2010,9160.0
+Argentina,ARG,Inflação,2010,
+Argentina,ARG,Comércio internacional,2010,34.97101326356957
+Argentina,ARG,Desemprego,2010,7.714
+Brasil,BRA,Exportações,2010,10.86558477525572
+Brasil,BRA,Investimento estrangeiro direto,2010,3.7300128835094495
+Brasil,BRA,PIB,2010,2208837745100.547
+Brasil,BRA,PIB per capita,2010,11403.282127874663
+Brasil,BRA,RNB per capita,2010,9750.0
+Brasil,BRA,Inflação,2010,5.03872690108074
+Brasil,BRA,Comércio internacional,2010,22.772178113176984
+Brasil,BRA,Desemprego,2010,8.42
+China,CHN,Exportações,2010,26.72274515024688
+China,CHN,Investimento estrangeiro direto,2010,3.935419967315116
+China,CHN,PIB,2010,6192564874453.29
+China,CHN,PIB per capita,2010,4629.245517100773
+China,CHN,RNB per capita,2010,4410.0
+China,CHN,Inflação,2010,3.17532475269199
+China,CHN,Comércio internacional,2010,49.85407223389774
+China,CHN,Desemprego,2010,4.53
+Alemanha,DEU,Exportações,2010,39.49534654298234
+Alemanha,DEU,Investimento estrangeiro direto,2010,2.481545288878531
+Alemanha,DEU,PIB,2010,3467093769666.6733
+Alemanha,DEU,PIB per capita,2010,42396.96659762935
+Alemanha,DEU,RNB per capita,2010,45530.0
+Alemanha,DEU,Inflação,2010,1.1038103778926
+Alemanha,DEU,Comércio internacional,2010,73.88523512002631
+Alemanha,DEU,Desemprego,2010,7.043
+Japão,JPN,Exportações,2010,14.78273790154695
+Japão,JPN,Investimento estrangeiro direto,2010,0.1280371552103393
+Japão,JPN,PIB,2010,5811578109447.068
+Japão,JPN,PIB per capita,2010,45378.137810939865
+Japão,JPN,RNB per capita,2010,44290.0
+Japão,JPN,Inflação,2010,-0.728243207517778
+Japão,JPN,Comércio internacional,2010,28.24001508606664
+Japão,JPN,Desemprego,2010,5.102
+Estados Unidos,USA,Exportações,2010,12.34135543220862
+Estados Unidos,USA,Investimento estrangeiro direto,2010,1.7545319211526158
+Estados Unidos,USA,PIB,2010,15048971000000.0
+Estados Unidos,USA,PIB per capita,2010,48642.6312088213
+Estados Unidos,USA,RNB per capita,2010,49180.0
+Estados Unidos,USA,Inflação,2010,1.6400434423899
+Estados Unidos,USA,Comércio internacional,2010,28.219882940833628
+Estados Unidos,USA,Desemprego,2010,9.633
+Argentina,ARG,Exportações,2011,18.44920914531549
+Argentina,ARG,Investimento estrangeiro direto,2011,2.044659978720082
+Argentina,ARG,PIB,2011,530158122010.4424
+Argentina,ARG,PIB per capita,2011,12704.283181968423
+Argentina,ARG,RNB per capita,2011,10590.0
+Argentina,ARG,Inflação,2011,
+Argentina,ARG,Comércio internacional,2011,35.20615499996436
+Argentina,ARG,Desemprego,2011,7.18
+Brasil,BRA,Exportações,2011,11.582512678545486
+Brasil,BRA,Investimento estrangeiro direto,2011,3.915180114054332
+Brasil,BRA,PIB,2011,2616156223917.687
+Brasil,BRA,PIB per capita,2011,13396.624356298567
+Brasil,BRA,RNB per capita,2011,11210.0
+Brasil,BRA,Inflação,2011,6.6364496221309
+Brasil,BRA,Comércio internacional,2011,23.93440517587209
+Brasil,BRA,Desemprego,2011,7.578
+China,CHN,Exportações,2011,26.15188289487593
+China,CHN,Investimento estrangeiro direto,2011,3.6506919022842337
+China,CHN,PIB,2011,7671757207851.289
+China,CHN,PIB per capita,2011,5703.760279733456
+China,CHN,RNB per capita,2011,5130.0
+China,CHN,Inflação,2011,5.55389892257493
+China,CHN,Comércio internacional,2011,49.94582722536431
+China,CHN,Desemprego,2011,4.55
+Alemanha,DEU,Exportações,2011,41.64362865911151
+Alemanha,DEU,Investimento estrangeiro direto,2011,2.5508949987541483
+Alemanha,DEU,PIB,2011,3823575803793.7817
+Alemanha,DEU,PIB per capita,2011,47630.97618835724
+Alemanha,DEU,RNB per capita,2011,48200.0
+Alemanha,DEU,Inflação,2011,2.07517283735874
+Alemanha,DEU,Comércio internacional,2011,78.43300290144198
+Alemanha,DEU,Desemprego,2011,5.967
+Japão,JPN,Exportações,2011,14.664526222108703
+Japão,JPN,Investimento estrangeiro direto,2011,-0.0135476953217395
+Japão,JPN,PIB,2011,6279422550218.702
+Japão,JPN,PIB per capita,2011,49122.07763424704
+Japão,JPN,RNB per capita,2011,47800.0
+Japão,JPN,Inflação,2011,-0.27245561610124
+Japão,JPN,Comércio internacional,2011,29.971385355847247
+Japão,JPN,Desemprego,2011,4.55
+Estados Unidos,USA,Exportações,2011,13.563463782582932
+Estados Unidos,USA,Investimento estrangeiro direto,2011,1.6891123514173192
+Estados Unidos,USA,PIB,2011,15599732000000.0
+Estados Unidos,USA,PIB per capita,2011,50024.8812320773
+Estados Unidos,USA,RNB per capita,2011,50620.0
+Estados Unidos,USA,Inflação,2011,3.156841568622
+Estados Unidos,USA,Comércio internacional,2011,30.842478575913997
+Estados Unidos,USA,Desemprego,2011,8.949
+Argentina,ARG,Exportações,2012,16.237859462024566
+Argentina,ARG,Investimento estrangeiro direto,2012,2.806671899829319
+Argentina,ARG,PIB,2012,545982375701.128
+Argentina,ARG,PIB per capita,2012,12949.71748665402
+Argentina,ARG,RNB per capita,2012,11770.0
+Argentina,ARG,Inflação,2012,
+Argentina,ARG,Comércio internacional,2012,30.526542371710804
+Argentina,ARG,Desemprego,2012,7.217
+Brasil,BRA,Exportações,2012,11.87753907043155
+Brasil,BRA,Investimento estrangeiro direto,2012,3.7549628564121793
+Brasil,BRA,PIB,2012,2465227802806.762
+Brasil,BRA,PIB per capita,2012,12521.721351996648
+Brasil,BRA,RNB per capita,2012,12460.0
+Brasil,BRA,Inflação,2012,5.40349914036997
+Brasil,BRA,Comércio internacional,2012,25.11427361073983
+Brasil,BRA,Desemprego,2012,7.251
+China,CHN,Exportações,2012,25.07670432956001
+China,CHN,Investimento estrangeiro direto,2012,2.7809913818161345
+China,CHN,PIB,2012,8673664713189.244
+China,CHN,PIB per capita,2012,6405.057424134903
+China,CHN,RNB per capita,2012,6010.0
+China,CHN,Inflação,2012,2.6195243264554
+China,CHN,Comércio internacional,2012,47.48021307843173
+China,CHN,Desemprego,2012,4.58
+Alemanha,DEU,Exportações,2012,42.68558343574062
+Alemanha,DEU,Investimento estrangeiro direto,2012,1.819641115643099
+Alemanha,DEU,PIB,2012,3596483233406.251
+Alemanha,DEU,PIB per capita,2012,44718.01592140687
+Alemanha,DEU,RNB per capita,2012,47480.0
+Alemanha,DEU,Inflação,2012,2.00848884782956
+Alemanha,DEU,Comércio internacional,2012,79.33164956703152
+Alemanha,DEU,Desemprego,2012,5.372
+Japão,JPN,Exportações,2012,14.273915458377518
+Japão,JPN,Investimento estrangeiro direto,2012,0.008635611369413
+Japão,JPN,PIB,2012,6333803928787.756
+Japão,JPN,PIB per capita,2012,49626.6830327571
+Japão,JPN,RNB per capita,2012,50540.0
+Japão,JPN,Inflação,2012,-0.0440645104432601
+Japão,JPN,Comércio internacional,2012,30.174299547803017
+Japão,JPN,Desemprego,2012,4.358
+Estados Unidos,USA,Exportações,2012,13.644051268705429
+Estados Unidos,USA,Investimento estrangeiro direto,2012,1.5402083306416832
+Estados Unidos,USA,PIB,2012,16253970000000.0
+Estados Unidos,USA,PIB per capita,2012,51708.39406140819
+Estados Unidos,USA,RNB per capita,2012,52610.0
+Estados Unidos,USA,Inflação,2012,2.06933726526066
+Estados Unidos,USA,Comércio internacional,2012,30.681839575193017
+Estados Unidos,USA,Desemprego,2012,8.069
+Argentina,ARG,Exportações,2013,14.617173388438564
+Argentina,ARG,Investimento estrangeiro direto,2013,1.7792055364853054
+Argentina,ARG,PIB,2013,552025140252.2463
+Argentina,ARG,PIB per capita,2013,12963.67577332604
+Argentina,ARG,RNB per capita,2013,12760.0
+Argentina,ARG,Inflação,2013,
+Argentina,ARG,Comércio internacional,2013,29.33392900210371
+Argentina,ARG,Desemprego,2013,7.1
+Brasil,BRA,Exportações,2013,11.742230646018948
+Brasil,BRA,Investimento estrangeiro direto,2013,3.0415090162433764
+Brasil,BRA,PIB,2013,2472819535557.2056
+Brasil,BRA,PIB per capita,2013,12458.8912138813
+Brasil,BRA,RNB per capita,2013,12950.0
+Brasil,BRA,Inflação,2013,6.204310666401
+Brasil,BRA,Comércio internacional,2013,25.7859573274674
+Brasil,BRA,Desemprego,2013,7.071
+China,CHN,Exportações,2013,24.163343090585368
+China,CHN,Investimento estrangeiro direto,2013,2.985987082619856
+China,CHN,PIB,2013,9743124247267.244
+China,CHN,PIB per capita,2013,7147.035186223441
+China,CHN,RNB per capita,2013,6860.0
+China,CHN,Inflação,2013,2.62105001748114
+China,CHN,Comércio internacional,2013,45.91604137955712
+China,CHN,Desemprego,2013,4.6
+Alemanha,DEU,Exportações,2013,41.6802838324356
+Alemanha,DEU,Investimento estrangeiro direto,2013,1.7651503652535934
+Alemanha,DEU,PIB,2013,3807023797050.991
+Alemanha,DEU,PIB per capita,2013,47206.83535142419
+Alemanha,DEU,RNB per capita,2013,48160.0
+Alemanha,DEU,Inflação,2013,1.50472330251876
+Alemanha,DEU,Comércio internacional,2013,77.58602885769305
+Alemanha,DEU,Desemprego,2013,5.316
+Japão,JPN,Exportações,2013,15.603709081255529
+Japão,JPN,Investimento estrangeiro direto,2013,0.201969683435447
+Japão,JPN,PIB,2013,5272297037396.964
+Japão,JPN,PIB per capita,2013,41369.19484794981
+Japão,JPN,RNB per capita,2013,49350.0
+Japão,JPN,Inflação,2013,0.335037912184741
+Japão,JPN,Comércio internacional,2013,33.59136944608071
+Japão,JPN,Desemprego,2013,4.038
+Estados Unidos,USA,Exportações,2013,13.553491881815448
+Estados Unidos,USA,Investimento estrangeiro direto,2013,1.7068681403471646
+Estados Unidos,USA,PIB,2013,16880683000000.0
+Estados Unidos,USA,PIB per capita,2013,53297.38629015953
+Estados Unidos,USA,RNB per capita,2013,53750.0
+Estados Unidos,USA,Inflação,2013,1.46483265562716
+Estados Unidos,USA,Comércio internacional,2013,29.94130628482272
+Estados Unidos,USA,Desemprego,2013,7.375
+Argentina,ARG,Exportações,2014,14.405478589375567
+Argentina,ARG,Investimento estrangeiro direto,2014,0.9624066503255188
+Argentina,ARG,PIB,2014,526319673731.6383
+Argentina,ARG,PIB per capita,2014,12233.144411918582
+Argentina,ARG,RNB per capita,2014,12240.0
+Argentina,ARG,Inflação,2014,
+Argentina,ARG,Comércio internacional,2014,28.40679364522745
+Argentina,ARG,Desemprego,2014,7.268
+Brasil,BRA,Exportações,2014,11.0119428190539
+Brasil,BRA,Investimento estrangeiro direto,2014,3.5713526695747717
+Brasil,BRA,PIB,2014,2456043727198.8545
+Brasil,BRA,PIB per capita,2014,12274.993968936304
+Brasil,BRA,RNB per capita,2014,12280.0
+Brasil,BRA,Inflação,2014,6.32904015516138
+Brasil,BRA,Comércio internacional,2014,24.685405813129123
+Brasil,BRA,Desemprego,2014,6.755
+China,CHN,Exportações,2014,23.071976694726256
+China,CHN,Investimento estrangeiro direto,2014,2.511558836704635
+China,CHN,PIB,2014,10674533168257.36
+China,CHN,PIB per capita,2014,7781.065974849738
+China,CHN,RNB per capita,2014,7600.0
+China,CHN,Inflação,2014,1.9216416278852
+China,CHN,Comércio internacional,2014,44.06845648125317
+China,CHN,Desemprego,2014,4.63
+Alemanha,DEU,Exportações,2014,41.693667552362726
+Alemanha,DEU,Investimento estrangeiro direto,2014,0.4377625717042457
+Alemanha,DEU,PIB,2014,3964870735760.7705
+Alemanha,DEU,PIB per capita,2014,48959.59912031329
+Alemanha,DEU,RNB per capita,2014,48610.0
+Alemanha,DEU,Inflação,2014,0.906794000434245
+Alemanha,DEU,Comércio internacional,2014,76.8483516336234
+Alemanha,DEU,Desemprego,2014,4.979
+Japão,JPN,Exportações,2014,17.10786277421568
+Japão,JPN,Investimento estrangeiro direto,2014,0.3961730286201966
+Japão,JPN,PIB,2014,4985763289560.809
+Japão,JPN,PIB per capita,2014,39172.8471161948
+Japão,JPN,RNB per capita,2014,45180.0
+Japão,JPN,Inflação,2014,2.75922671353253
+Japão,JPN,Comércio internacional,2014,36.764325021828206
+Japão,JPN,Desemprego,2014,3.589
+Estados Unidos,USA,Exportações,2014,13.508214213223454
+Estados Unidos,USA,Investimento estrangeiro direto,2014,1.4303386309216797
+Estados Unidos,USA,PIB,2014,17608138000000.0
+Estados Unidos,USA,PIB per capita,2014,55153.3940182967
+Estados Unidos,USA,RNB per capita,2014,55520.0
+Estados Unidos,USA,Inflação,2014,1.62222297740817
+Estados Unidos,USA,Comércio internacional,2014,29.90656933742796
+Estados Unidos,USA,Desemprego,2014,6.168
+Argentina,ARG,Exportações,2015,10.705652050453766
+Argentina,ARG,Investimento estrangeiro direto,2015,1.9771346178442624
+Argentina,ARG,PIB,2015,594749285413.2124
+Argentina,ARG,PIB per capita,2015,13679.626498095417
+Argentina,ARG,RNB per capita,2015,12500.0
+Argentina,ARG,Inflação,2015,
+Argentina,ARG,Comércio internacional,2015,22.48622608897916
+Argentina,ARG,Desemprego,2015,7.577
+Brasil,BRA,Exportações,2015,12.900191418385951
+Brasil,BRA,Investimento estrangeiro direto,2015,3.5921493179134427
+Brasil,BRA,PIB,2015,1802212206814.504
+Brasil,BRA,PIB per capita,2015,8936.196617121128
+Brasil,BRA,RNB per capita,2015,10330.0
+Brasil,BRA,Inflação,2015,9.02990102416136
+Brasil,BRA,Comércio internacional,2015,26.95362593736003
+Brasil,BRA,Desemprego,2015,8.538
+China,CHN,Exportações,2015,20.93906422343264
+China,CHN,Investimento estrangeiro direto,2015,2.149572847315629
+China,CHN,PIB,2015,11280814787468.914
+China,CHN,PIB per capita,2015,8175.332850773929
+China,CHN,RNB per capita,2015,8040.0
+China,CHN,Inflação,2015,1.43702380935654
+China,CHN,Comércio internacional,2015,38.69718483626247
+China,CHN,Desemprego,2015,4.65
+Alemanha,DEU,Exportações,2015,42.58539761518352
+Alemanha,DEU,Investimento estrangeiro direto,2015,1.8223993806364052
+Alemanha,DEU,PIB,2015,3425099578746.092
+Alemanha,DEU,PIB per capita,2015,41929.75491107217
+Alemanha,DEU,RNB per capita,2015,46590.0
+Alemanha,DEU,Inflação,2015,0.514426137125456
+Alemanha,DEU,Comércio internacional,2015,77.75658156869224
+Alemanha,DEU,Desemprego,2015,4.612
+Japão,JPN,Exportações,2015,17.092109978615937
+Japão,JPN,Investimento estrangeiro direto,2015,0.1158295193364031
+Japão,JPN,PIB,2015,4534438580494.94
+Japão,JPN,PIB per capita,2015,35664.64461106127
+Japão,JPN,RNB per capita,2015,40140.0
+Japão,JPN,Inflação,2015,0.795279630579839
+Japão,JPN,Comércio internacional,2015,34.72763058862926
+Japão,JPN,Desemprego,2015,3.385
+Estados Unidos,USA,Exportações,2015,12.41114863012714
+Estados Unidos,USA,Investimento estrangeiro direto,2015,2.7954822020135643
+Estados Unidos,USA,PIB,2015,18295019000000.0
+Estados Unidos,USA,PIB per capita,2015,56849.46979231594
+Estados Unidos,USA,RNB per capita,2015,56320.0
+Estados Unidos,USA,Inflação,2015,0.11862713555245
+Estados Unidos,USA,Comércio internacional,2015,27.68821393407681
+Estados Unidos,USA,Desemprego,2015,5.28
+Argentina,ARG,Exportações,2016,12.527095169000932
+Argentina,ARG,Investimento estrangeiro direto,2016,0.5847489411730086
+Argentina,ARG,PIB,2016,557532320662.9546
+Argentina,ARG,PIB per capita,2016,12699.962313775635
+Argentina,ARG,RNB per capita,2016,12130.0
+Argentina,ARG,Inflação,2016,
+Argentina,ARG,Comércio internacional,2016,26.093887848879856
+Argentina,ARG,Desemprego,2016,8.088
+Brasil,BRA,Exportações,2016,12.466679042996844
+Brasil,BRA,Investimento estrangeiro direto,2016,4.137378038658919
+Brasil,BRA,PIB,2016,1795693482853.0127
+Brasil,BRA,PIB per capita,2016,8836.286527356575
+Brasil,BRA,RNB per capita,2016,9050.0
+Brasil,BRA,Inflação,2016,8.73914352329393
+Brasil,BRA,Comércio internacional,2016,24.53368207770058
+Brasil,BRA,Desemprego,2016,11.58
+China,CHN,Exportações,2016,19.203650736541192
+China,CHN,Investimento estrangeiro direto,2016,1.525394703153943
+China,CHN,PIB,2016,11456024084961.98
+China,CHN,PIB per capita,2016,8254.868593203568
+China,CHN,RNB per capita,2016,8360.0
+China,CHN,Inflação,2016,2.00000182191943
+China,CHN,Comércio internacional,2016,36.177170692978
+China,CHN,Desemprego,2016,4.56
+Alemanha,DEU,Exportações,2016,41.63554195185919
+Alemanha,DEU,Investimento estrangeiro direto,2016,1.643658401173028
+Alemanha,DEU,PIB,2016,3536787895178.997
+Alemanha,DEU,PIB per capita,2016,42948.938193269365
+Alemanha,DEU,RNB per capita,2016,45340.0
+Alemanha,DEU,Inflação,2016,0.491747008445174
+Alemanha,DEU,Comércio internacional,2016,76.00599021660548
+Alemanha,DEU,Desemprego,2016,4.104
+Japão,JPN,Exportações,2016,15.722396112312415
+Japão,JPN,Investimento estrangeiro direto,2016,0.8013956441236678
+Japão,JPN,PIB,2016,5110357383254.436
+Japão,JPN,PIB per capita,2016,40214.96886315619
+Japão,JPN,RNB per capita,2016,39220.0
+Japão,JPN,Inflação,2016,-0.127258844489753
+Japão,JPN,Comércio internacional,2016,30.65627930685543
+Japão,JPN,Desemprego,2016,3.132
+Estados Unidos,USA,Exportações,2016,11.888159227325328
+Estados Unidos,USA,Investimento estrangeiro direto,2016,2.522681173797507
+Estados Unidos,USA,PIB,2016,18804913000000.0
+Estados Unidos,USA,PIB per capita,2016,57976.62820429104
+Estados Unidos,USA,RNB per capita,2016,56830.0
+Estados Unidos,USA,Inflação,2016,1.26158320570535
+Estados Unidos,USA,Comércio internacional,2016,26.452597786546526
+Estados Unidos,USA,Desemprego,2016,4.869
+Argentina,ARG,Exportações,2017,11.320283359673338
+Argentina,ARG,Investimento estrangeiro direto,2017,1.7893650408380557
+Argentina,ARG,PIB,2017,643628393281.364
+Argentina,ARG,PIB per capita,2017,14532.500930851062
+Argentina,ARG,RNB per capita,2017,13070.0
+Argentina,ARG,Inflação,2017,
+Argentina,ARG,Comércio internacional,2017,25.28960113767786
+Argentina,ARG,Desemprego,2017,8.347
+Brasil,BRA,Exportações,2017,12.518967869876754
+Brasil,BRA,Investimento estrangeiro direto,2017,3.338259817390387
+Brasil,BRA,PIB,2017,2063514977365.6548
+Brasil,BRA,PIB per capita,2017,10080.509281930525
+Brasil,BRA,RNB per capita,2017,8830.0
+Brasil,BRA,Inflação,2017,3.44637335032669
+Brasil,BRA,Comércio internacional,2017,24.319734374305654
+Brasil,BRA,Desemprego,2017,12.792
+China,CHN,Exportações,2017,19.33563016577276
+China,CHN,Investimento estrangeiro direto,2017,1.3246897174848196
+China,CHN,PIB,2017,12537559062282.92
+China,CHN,PIB per capita,2017,8979.676527098563
+China,CHN,RNB per capita,2017,8830.0
+China,CHN,Inflação,2017,1.59313600071435
+China,CHN,Comércio internacional,2017,36.950852615859965
+China,CHN,Desemprego,2017,4.47
+Alemanha,DEU,Exportações,2017,42.202957598159074
+Alemanha,DEU,Investimento estrangeiro direto,2017,2.8891458841418367
+Alemanha,DEU,PIB,2017,3765351626105.8887
+Alemanha,DEU,PIB per capita,2017,45553.93414953386
+Alemanha,DEU,RNB per capita,2017,44730.0
+Alemanha,DEU,Inflação,2017,1.50949485109628
+Alemanha,DEU,Comércio internacional,2017,77.45483947424478
+Alemanha,DEU,Desemprego,2017,3.781
+Japão,JPN,Exportações,2017,17.215825339441782
+Japão,JPN,Investimento estrangeiro direto,2017,0.3731914803192401
+Japão,JPN,PIB,2017,5038231631660.707
+Japão,JPN,PIB per capita,2017,39679.86352629483
+Japão,JPN,RNB per capita,2017,39700.0
+Japão,JPN,Inflação,2017,0.484199796126385
+Japão,JPN,Comércio internacional,2017,33.68883367927817
+Japão,JPN,Desemprego,2017,2.822
+Estados Unidos,USA,Exportações,2017,12.177481026766024
+Estados Unidos,USA,Investimento estrangeiro direto,2017,1.9417755424686247
+Estados Unidos,USA,PIB,2017,19612102000000.0
+Estados Unidos,USA,PIB per capita,2017,60047.71907283069
+Estados Unidos,USA,RNB per capita,2017,58860.0
+Estados Unidos,USA,Inflação,2017,2.13011000365961
+Estados Unidos,USA,Comércio internacional,2017,27.125338222287443
+Estados Unidos,USA,Desemprego,2017,4.355
+Argentina,ARG,Exportações,2018,14.436685749903372
+Argentina,ARG,Investimento estrangeiro direto,2018,2.232531576892528
+Argentina,ARG,PIB,2018,524819892360.1758
+Argentina,ARG,PIB per capita,2018,11752.799892297908
+Argentina,ARG,RNB per capita,2018,12390.0
+Argentina,ARG,Inflação,2018,34.27722371310032
+Argentina,ARG,Comércio internacional,2018,30.7625359549926
+Argentina,ARG,Desemprego,2018,9.22
+Brasil,BRA,Exportações,2018,14.634999495507516
+Brasil,BRA,Investimento estrangeiro direto,2018,4.078588214549473
+Brasil,BRA,PIB,2018,1916933898010.9883
+Brasil,BRA,PIB per capita,2018,9300.661649232186
+Brasil,BRA,RNB per capita,2018,9320.0
+Brasil,BRA,Inflação,2018,3.66485028376728
+Brasil,BRA,Comércio internacional,2018,28.876203376386574
+Brasil,BRA,Desemprego,2018,12.329
+China,CHN,Exportações,2018,18.770519802938026
+China,CHN,Investimento estrangeiro direto,2018,1.663619922844081
+China,CHN,PIB,2018,14147765772963.76
+China,CHN,PIB per capita,2018,10085.663814881918
+China,CHN,RNB per capita,2018,9720.0
+China,CHN,Inflação,2018,2.07479039965576
+China,CHN,Comércio internacional,2018,36.894384391471846
+China,CHN,Desemprego,2018,4.31
+Alemanha,DEU,Exportações,2018,42.496891407471686
+Alemanha,DEU,Investimento estrangeiro direto,2018,4.000828752736869
+Alemanha,DEU,PIB,2018,4055433215301.958
+Alemanha,DEU,PIB per capita,2018,48916.16866121543
+Alemanha,DEU,RNB per capita,2018,48770.0
+Alemanha,DEU,Inflação,2018,1.73216879766941
+Alemanha,DEU,Comércio internacional,2018,79.12522604636536
+Alemanha,DEU,Desemprego,2018,3.384
+Japão,JPN,Exportações,2018,17.91114347886818
+Japão,JPN,Investimento estrangeiro direto,2018,0.4906466185993071
+Japão,JPN,PIB,2018,5154293721629.556
+Japão,JPN,PIB per capita,2018,40645.47808651896
+Japão,JPN,RNB per capita,2018,42720.0
+Japão,JPN,Inflação,2018,0.989094598021848
+Japão,JPN,Comércio internacional,2018,35.8035749582494
+Japão,JPN,Desemprego,2018,2.467
+Estados Unidos,USA,Exportações,2018,12.287110759626648
+Estados Unidos,USA,Investimento estrangeiro direto,2018,1.039454087998189
+Estados Unidos,USA,PIB,2018,20656516000000.0
+Estados Unidos,USA,PIB per capita,2018,62875.66613827284
+Estados Unidos,USA,RNB per capita,2018,63040.0
+Estados Unidos,USA,Inflação,2018,2.44258329692816
+Estados Unidos,USA,Comércio internacional,2018,27.44535913026185
+Estados Unidos,USA,Desemprego,2018,3.896
+Argentina,ARG,Exportações,2019,17.924878377846202
+Argentina,ARG,Investimento estrangeiro direto,2019,1.4850068757069668
+Argentina,ARG,PIB,2019,447754683615.22455
+Argentina,ARG,PIB per capita,2019,9955.974786804276
+Argentina,ARG,RNB per capita,2019,11210.0
+Argentina,ARG,Inflação,2019,53.5483043492339
+Argentina,ARG,Comércio internacional,2019,32.630615045849886
+Argentina,ARG,Desemprego,2019,9.843
+Brasil,BRA,Exportações,2019,14.122919191317823
+Brasil,BRA,Investimento estrangeiro direto,2019,3.692673213156
+Brasil,BRA,PIB,2019,1873288205059.69
+Brasil,BRA,PIB per capita,2019,9029.833266810732
+Brasil,BRA,RNB per capita,2019,9410.0
+Brasil,BRA,Inflação,2019,3.73297621216893
+Brasil,BRA,Comércio internacional,2019,28.89025786989636
+Brasil,BRA,Desemprego,2019,11.936
+China,CHN,Exportações,2019,18.139822286405312
+China,CHN,Investimento estrangeiro direto,2019,1.2854922684799166
+China,CHN,PIB,2019,14560167101283.44
+China,CHN,PIB per capita,2019,10342.90095243346
+China,CHN,RNB per capita,2019,10510.0
+China,CHN,Inflação,2019,2.89923416358226
+China,CHN,Comércio internacional,2019,35.45443502814074
+China,CHN,Desemprego,2019,4.56
+Alemanha,DEU,Exportações,2019,42.34024448163561
+Alemanha,DEU,Investimento estrangeiro direto,2019,1.905693013978199
+Alemanha,DEU,PIB,2019,3959894794039.2095
+Alemanha,DEU,PIB per capita,2019,47656.19973974703
+Alemanha,DEU,RNB per capita,2019,50350.0
+Alemanha,DEU,Inflação,2019,1.44565976888253
+Alemanha,DEU,Comércio internacional,2019,79.0732427175683
+Alemanha,DEU,Desemprego,2019,3.163
+Japão,JPN,Exportações,2019,17.037797418149893
+Japão,JPN,Investimento estrangeiro direto,2019,0.7617691702407953
+Japão,JPN,PIB,2019,5245755000479.025
+Japão,JPN,PIB per capita,2019,41424.86556015434
+Japão,JPN,RNB per capita,2019,42960.0
+Japão,JPN,Inflação,2019,0.468776159383949
+Japão,JPN,Comércio internacional,2019,34.35829727999888
+Japão,JPN,Desemprego,2019,2.351
+Estados Unidos,USA,Exportações,2019,11.789197409728567
+Estados Unidos,USA,Investimento estrangeiro direto,2019,1.466965014176892
+Estados Unidos,USA,PIB,2019,21539982000000.0
+Estados Unidos,USA,PIB per capita,2019,65227.95659110383
+Estados Unidos,USA,RNB per capita,2019,65840.0
+Estados Unidos,USA,Inflação,2019,1.8122100752602
+Estados Unidos,USA,Comércio internacional,2019,26.25848062454277
+Estados Unidos,USA,Desemprego,2019,3.669
+Argentina,ARG,Exportações,2020,16.605414437248417
+Argentina,ARG,Investimento estrangeiro direto,2020,1.266169243087208
+Argentina,ARG,PIB,2020,385740508436.9652
+Argentina,ARG,PIB per capita,2020,8535.59938004389
+Argentina,ARG,RNB per capita,2020,9040.0
+Argentina,ARG,Inflação,2020,42.01509473765087
+Argentina,ARG,Comércio internacional,2020,30.20369880741596
+Argentina,ARG,Desemprego,2020,11.461
+Brasil,BRA,Exportações,2020,16.45355200940705
+Brasil,BRA,Investimento estrangeiro direto,2020,2.592637953102746
+Brasil,BRA,PIB,2020,1476107231310.4937
+Brasil,BRA,PIB per capita,2020,7074.1937833764405
+Brasil,BRA,RNB per capita,2020,8080.0
+Brasil,BRA,Inflação,2020,3.21176803803376
+Brasil,BRA,Comércio internacional,2020,32.30207854379395
+Brasil,BRA,Desemprego,2020,13.697
+China,CHN,Exportações,2020,18.2696013805051
+China,CHN,Investimento estrangeiro direto,2020,1.687707562920821
+China,CHN,PIB,2020,14996414166715.092
+China,CHN,PIB per capita,2020,10627.463798961868
+China,CHN,RNB per capita,2020,10740.0
+China,CHN,Inflação,2020,2.41942189457782
+China,CHN,Comércio internacional,2020,34.337778473884
+China,CHN,Desemprego,2020,5.0
+Alemanha,DEU,Exportações,2020,39.11980688088283
+Alemanha,DEU,Investimento estrangeiro direto,2020,4.485235478127509
+Alemanha,DEU,PIB,2020,3941398957073.941
+Alemanha,DEU,PIB per capita,2020,47394.87345044692
+Alemanha,DEU,RNB per capita,2020,48540.0
+Alemanha,DEU,Inflação,2020,0.144877925813981
+Alemanha,DEU,Comércio internacional,2020,72.93353271201373
+Alemanha,DEU,Desemprego,2020,3.881
+Japão,JPN,Exportações,2020,15.128690298631376
+Japão,JPN,Investimento estrangeiro direto,2020,1.20605775501323
+Japão,JPN,PIB,2020,5189197543645.384
+Japão,JPN,PIB per capita,2020,41098.97390045528
+Japão,JPN,RNB per capita,2020,41880.0
+Japão,JPN,Inflação,2020,-0.024995834027731
+Japão,JPN,Comércio internacional,2020,30.51922268922729
+Japão,JPN,Desemprego,2020,2.809
+Estados Unidos,USA,Exportações,2020,10.123080955052709
+Estados Unidos,USA,Investimento estrangeiro direto,2020,0.6412360146282989
+Estados Unidos,USA,PIB,2020,21375281000000.0
+Estados Unidos,USA,PIB per capita,2020,64465.297141574825
+Estados Unidos,USA,RNB per capita,2020,64630.0
+Estados Unidos,USA,Inflação,2020,1.23358439630629
+Estados Unidos,USA,Comércio internacional,2020,23.139943750914902
+Estados Unidos,USA,Desemprego,2020,8.055
+Argentina,ARG,Exportações,2021,18.06670916903649
+Argentina,ARG,Investimento estrangeiro direto,2021,1.3683808316243802
+Argentina,ARG,PIB,2021,486564085480.0355
+Argentina,ARG,PIB per capita,2021,10738.017922338438
+Argentina,ARG,RNB per capita,2021,10070.0
+Argentina,ARG,Inflação,2021,48.40937862551991
+Argentina,ARG,Comércio internacional,2021,33.07868956746599
+Argentina,ARG,Desemprego,2021,8.736
+Brasil,BRA,Exportações,2021,19.109430368870864
+Brasil,BRA,Investimento estrangeiro direto,2021,2.7797908493815897
+Brasil,BRA,PIB,2021,1670647398904.9016
+Brasil,BRA,PIB per capita,2021,7972.536649864598
+Brasil,BRA,RNB per capita,2021,8060.0
+Brasil,BRA,Inflação,2021,8.30165975585673
+Brasil,BRA,Comércio internacional,2021,37.656330759808206
+Brasil,BRA,Desemprego,2021,13.158
+China,CHN,Exportações,2021,19.4350556514909
+China,CHN,Investimento estrangeiro direto,2021,1.8903454142588
+China,CHN,PIB,2021,18201698719563.96
+China,CHN,PIB per capita,2021,12887.435724294062
+China,CHN,RNB per capita,2021,12220.0
+China,CHN,Inflação,2021,0.981015135544881
+China,CHN,Comércio internacional,2021,36.64287896437538
+China,CHN,Desemprego,2021,4.55
+Alemanha,DEU,Exportações,2021,42.51983792914288
+Alemanha,DEU,Investimento estrangeiro direto,2021,2.93002168676674
+Alemanha,DEU,PIB,2021,4355251953410.783
+Alemanha,DEU,PIB per capita,2021,52349.24599944222
+Alemanha,DEU,RNB per capita,2021,52850.0
+Alemanha,DEU,Inflação,2021,3.06666666666673
+Alemanha,DEU,Comércio internacional,2021,79.91953486098512
+Alemanha,DEU,Desemprego,2021,3.594
+Japão,JPN,Exportações,2021,17.461985379957905
+Japão,JPN,Investimento estrangeiro direto,2021,0.6702565912218803
+Japão,JPN,PIB,2021,5225933520753.097
+Japão,JPN,PIB per capita,2021,41580.73904070501
+Japão,JPN,RNB per capita,2021,45160.0
+Japão,JPN,Inflação,2021,-0.233352779398263
+Japão,JPN,Comércio internacional,2021,35.42539273405387
+Japão,JPN,Desemprego,2021,2.808
+Estados Unidos,USA,Exportações,2021,10.826668779710731
+Estados Unidos,USA,Investimento estrangeiro direto,2021,2.014512144980674
+Estados Unidos,USA,PIB,2021,23725645000000.0
+Estados Unidos,USA,PIB per capita,2021,71441.23198059468
+Estados Unidos,USA,RNB per capita,2021,71510.0
+Estados Unidos,USA,Inflação,2021,4.69785886363742
+Estados Unidos,USA,Comércio internacional,2021,25.23272602283309
+Estados Unidos,USA,Desemprego,2021,5.349
+Argentina,ARG,Exportações,2022,16.281667725325406
+Argentina,ARG,Investimento estrangeiro direto,2022,2.3984601182853007
+Argentina,ARG,PIB,2022,633993756301.0798
+Argentina,ARG,PIB per capita,2022,13962.18940872232
+Argentina,ARG,RNB per capita,2022,11890.0
+Argentina,ARG,Inflação,2022,72.43075753182404
+Argentina,ARG,Comércio internacional,2022,31.580179260625613
+Argentina,ARG,Desemprego,2022,6.805
+Brasil,BRA,Exportações,2022,19.63076500343705
+Brasil,BRA,Investimento estrangeiro direto,2022,3.868031797013901
+Brasil,BRA,PIB,2022,1951923942083.32
+Brasil,BRA,PIB per capita,2022,9281.33334441234
+Brasil,BRA,RNB per capita,2022,8440.0
+Brasil,BRA,Inflação,2022,9.28010608956872
+Brasil,BRA,Comércio internacional,2022,38.81606597633972
+Brasil,BRA,Desemprego,2022,9.231
+China,CHN,Exportações,2022,20.22775603304103
+China,CHN,Investimento estrangeiro direto,2022,1.0384136547434903
+China,CHN,PIB,2022,18316765021690.16
+China,CHN,PIB per capita,2022,12970.605641432652
+China,CHN,RNB per capita,2022,13170.0
+China,CHN,Inflação,2022,1.9735755573905
+China,CHN,Comércio internacional,2022,37.51255567817104
+China,CHN,Desemprego,2022,4.98
+Alemanha,DEU,Exportações,2022,45.62840434251853
+Alemanha,DEU,Investimento estrangeiro direto,2022,1.8226939798405843
+Alemanha,DEU,PIB,2022,4201021706478.616
+Alemanha,DEU,PIB per capita,2022,50506.51796385433
+Alemanha,DEU,RNB per capita,2022,55200.0
+Alemanha,DEU,Inflação,2022,6.87257438551096
+Alemanha,DEU,Comércio internacional,2022,88.78575421305011
+Alemanha,DEU,Desemprego,2022,3.137
+Japão,JPN,Exportações,2022,20.64786734703298
+Japão,JPN,Investimento estrangeiro direto,2022,1.08260095152642
+Japão,JPN,PIB,2022,4447976207314.783
+Japão,JPN,PIB per capita,2022,35548.2645222433
+Japão,JPN,RNB per capita,2022,44300.0
+Japão,JPN,Inflação,2022,2.49770278172254
+Japão,JPN,Comércio internacional,2022,44.86063102003999
+Japão,JPN,Desemprego,2022,2.614
+Estados Unidos,USA,Exportações,2022,11.654097044001496
+Estados Unidos,USA,Investimento estrangeiro direto,2022,1.6343208922611558
+Estados Unidos,USA,PIB,2022,26054614000000.0
+Estados Unidos,USA,PIB per capita,2022,78008.6895811877
+Estados Unidos,USA,RNB per capita,2022,77230.0
+Estados Unidos,USA,Inflação,2022,8.00279982052121
+Estados Unidos,USA,Comércio internacional,2022,26.907898155773868
+Estados Unidos,USA,Desemprego,2022,3.65
+Argentina,ARG,Exportações,2023,12.822312096104724
+Argentina,ARG,Investimento estrangeiro direto,2023,4.044484941408566
+Argentina,ARG,PIB,2023,649461687959.1744
+Argentina,ARG,PIB per capita,2023,14261.84656679479
+Argentina,ARG,RNB per capita,2023,12920.0
+Argentina,ARG,Inflação,2023,133.4889355941749
+Argentina,ARG,Comércio internacional,2023,26.67695124822146
+Argentina,ARG,Desemprego,2023,6.139
+Brasil,BRA,Exportações,2023,17.969324303274053
+Brasil,BRA,Investimento estrangeiro direto,2023,2.863833442982072
+Brasil,BRA,PIB,2023,2191131765684.6296
+Brasil,BRA,PIB per capita,2023,10377.589279255684
+Brasil,BRA,RNB per capita,2023,9310.0
+Brasil,BRA,Inflação,2023,4.59356282283203
+Brasil,BRA,Comércio internacional,2023,33.6662298301438
+Brasil,BRA,Desemprego,2023,7.947
+China,CHN,Exportações,2023,19.402309164837643
+China,CHN,Investimento estrangeiro direto,2023,0.2809911036348164
+China,CHN,PIB,2023,18270356654533.21
+China,CHN,PIB per capita,2023,12951.178239704272
+China,CHN,RNB per capita,2023,13750.0
+China,CHN,Inflação,2023,0.23483682889305
+China,CHN,Comércio internacional,2023,36.7391496938394
+China,CHN,Desemprego,2023,4.67
+Alemanha,DEU,Exportações,2023,42.96726241968474
+Alemanha,DEU,Investimento estrangeiro direto,2023,1.992108139812772
+Alemanha,DEU,PIB,2023,4562207532490.276
+Alemanha,DEU,PIB per capita,2023,54776.76682354909
+Alemanha,DEU,RNB per capita,2023,55420.0
+Alemanha,DEU,Inflação,2023,5.94643667725823
+Alemanha,DEU,Comércio internacional,2023,81.96254837876336
+Alemanha,DEU,Desemprego,2023,3.071
+Japão,JPN,Exportações,2023,21.059310134359684
+Japão,JPN,Investimento estrangeiro direto,2023,0.4562976986479855
+Japão,JPN,PIB,2023,4384854269961.928
+Japão,JPN,PIB per capita,2023,35215.00353536598
+Japão,JPN,RNB per capita,2023,40740.0
+Japão,JPN,Inflação,2023,3.26813365933163
+Japão,JPN,Comércio internacional,2023,43.59508338027346
+Japão,JPN,Desemprego,2023,2.6
+Estados Unidos,USA,Exportações,2023,11.050673719092703
+Estados Unidos,USA,Investimento estrangeiro direto,2023,1.2573819687721457
+Estados Unidos,USA,PIB,2023,27811517000000.0
+Estados Unidos,USA,PIB per capita,2023,82586.78477078943
+Estados Unidos,USA,RNB per capita,2023,79950.0
+Estados Unidos,USA,Inflação,2023,4.11633838374487
+Estados Unidos,USA,Comércio internacional,2023,24.92929817528472
+Estados Unidos,USA,Desemprego,2023,3.638
+Argentina,ARG,Exportações,2024,15.249748592882389
+Argentina,ARG,Investimento estrangeiro direto,2024,1.9369007260681663
+Argentina,ARG,PIB,2024,638365455340.0404
+Argentina,ARG,PIB per capita,2024,13969.78366037374
+Argentina,ARG,RNB per capita,2024,13530.0
+Argentina,ARG,Inflação,2024,219.883929014578
+Argentina,ARG,Comércio internacional,2024,27.929760849367003
+Argentina,ARG,Desemprego,2024,7.15
+Brasil,BRA,Exportações,2024,17.938579439855868
+Brasil,BRA,Investimento estrangeiro direto,2024,3.38960808548439
+Brasil,BRA,PIB,2024,2185821610689.3103
+Brasil,BRA,PIB per capita,2024,10310.548697369348
+Brasil,BRA,RNB per capita,2024,9930.0
+Brasil,BRA,Inflação,2024,4.36746407652336
+Brasil,BRA,Comércio internacional,2024,35.58452393862435
+Brasil,BRA,Desemprego,2024,6.801
+China,CHN,Exportações,2024,20.44282836658912
+China,CHN,Investimento estrangeiro direto,2024,0.2276951253068947
+China,CHN,PIB,2024,18729668435847.992
+China,CHN,PIB per capita,2024,13293.116226936598
+China,CHN,RNB per capita,2024,13660.0
+China,CHN,Inflação,2024,0.218128938439177
+China,CHN,Comércio internacional,2024,37.95606013725439
+China,CHN,Desemprego,2024,4.59
+Alemanha,DEU,Exportações,2024,41.43405937209082
+Alemanha,DEU,Investimento estrangeiro direto,2024,1.3368051294041288
+Alemanha,DEU,PIB,2024,4685592577804.687
+Alemanha,DEU,PIB per capita,2024,56103.73231825545
+Alemanha,DEU,RNB per capita,2024,55090.0
+Alemanha,DEU,Inflação,2024,2.2564981433876
+Alemanha,DEU,Comércio internacional,2024,79.09073058949357
+Alemanha,DEU,Desemprego,2024,3.4
+Japão,JPN,Exportações,2024,21.97990936984608
+Japão,JPN,Investimento estrangeiro direto,2024,0.4504548172922469
+Japão,JPN,PIB,2024,4190008188358.5737
+Japão,JPN,PIB per capita,2024,33797.10142878761
+Japão,JPN,RNB per capita,2024,37170.0
+Japão,JPN,Inflação,2024,2.7385368163524
+Japão,JPN,Comércio internacional,2024,44.85293885775733
+Japão,JPN,Desemprego,2024,2.5
+Estados Unidos,USA,Exportações,2024,10.974696475150038
+Estados Unidos,USA,Investimento estrangeiro direto,2024,0.8484670957037257
+Estados Unidos,USA,PIB,2024,29298013000000.0
+Estados Unidos,USA,PIB per capita,2024,86169.66415819174
+Estados Unidos,USA,RNB per capita,2024,82910.0
+Estados Unidos,USA,Inflação,2024,2.94952520485207
+Estados Unidos,USA,Comércio internacional,2024,25.016017297828352
+Estados Unidos,USA,Desemprego,2024,4.022
