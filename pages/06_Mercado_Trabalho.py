@@ -107,3 +107,16 @@ if not df_trabalho.empty:
 
 else:
     st.warning("Não existem dados para os filtros selecionados.")
+
+st.markdown("""
+    ### 💡 Interpretação dos resultados
+
+    A taxa de desemprego permite avaliar as condições do mercado
+    de trabalho em cada país. A comparação ao longo dos anos
+    ajuda a identificar períodos de aumento ou redução do
+    desemprego.
+
+    As diferenças entre os países demonstram que as condições
+    de emprego variam entre as economias. Os filtros permitem
+    observar essas mudanças em diferentes períodos.
+    """)

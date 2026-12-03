@@ -7,6 +7,16 @@ O Dashboard Econômico Mundial é um projeto desenvolvido em Python com Streamli
 
 A aplicação apresenta visualizações interativas que permitem explorar tendências econômicas e comparar o comportamento dos indicadores ao longo do período analisado.
 
+## Identificação do Projeto
+
+- **Autor:** Daniel Scheffel de Oliveira
+- **Modalidade:** Trabalho individual
+- **Tema:** Análise de dados econômicos mundiais
+- **Objetivo:** Analisar e comparar indicadores econômicos de seis países entre 2000 e 2024.
+- **Fonte dos dados:** World Bank — World Development Indicators (WDI).
+- **Site:** https://data.worldbank.org/
+- **Dashboard publicado:** https://projetodashboardmundial-gk2u55z4zwfquu6e4kygbj.streamlit.app/
+
 ## 🌎 Países analisados
 
 - Argentina
@@ -89,13 +99,13 @@ Também não foram encontrados registros duplicados.
 ### 1. Clonar o repositório
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/DanielScheffel/projeto_dashboard_mundial.git
 ```
 
 ### 2. Entrar na pasta do projeto
 
 ```bash
-cd projeto_dashboard
+cd projeto_dashboard_mundial
 ```
 
 ### 3. Criar um ambiente virtual

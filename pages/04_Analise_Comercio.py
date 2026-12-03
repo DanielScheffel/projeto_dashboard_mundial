@@ -115,6 +115,18 @@ if not df_comercio.empty:
 else:
     st.warning("Não existem dados para os filtros selecionados.")
 
+st.markdown("""
+### 💡 Interpretação dos resultados
+
+Os indicadores de exportações e comércio internacional
+permitem observar a participação das economias nas relações
+comerciais. A comparação entre os países ajuda a identificar
+diferenças de desempenho e mudanças ao longo dos anos.
+
+Os filtros permitem analisar como cada país se comportou
+em diferentes períodos, destacando possíveis avanços e oscilações.
+""")
+
 # Tabela
 st.subheader("Dados utilizados na análise")
 

@@ -105,6 +105,20 @@ if not df_inflacao.empty:
 else:
     st.warning("Não existem dados para os filtros selecionados.")
 
+st.markdown("""
+### 💡 Interpretação dos resultados
+
+A inflação representa a variação dos preços ao longo do tempo.
+O gráfico permite comparar o comportamento desse indicador
+entre os países e identificar períodos de maior ou menor
+pressão inflacionária.
+
+As diferenças observadas mostram que cada economia apresentou
+um comportamento próprio. Os valores ausentes da Argentina
+nos primeiros anos devem ser considerados na interpretação,
+pois não representam inflação igual a zero.
+""")
+
 # Tabela
 st.subheader("Dados utilizados na análise")
 

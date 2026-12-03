@@ -12,6 +12,8 @@ df = carregar_dados()
 
 st.title("📊 Dashboard Econômico Mundial")
 
+st.caption("Autor: Daniel Scheffel de Oliveira | Trabalho individual")
+
 st.markdown("""
 Bem-vindo ao Dashboard Econômico Mundial!
 
@@ -85,5 +87,6 @@ st.caption(
 )
 
 st.caption(
-    "Fonte: conjunto de dados econômicos utilizado no projeto."
+    "Fonte: World Bank — World Development Indicators (WDI). "
+    "Disponível em: https://data.worldbank.org/"
 )

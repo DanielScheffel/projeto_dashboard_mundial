@@ -80,6 +80,18 @@ if not df_filtrado.empty:
 else:
     st.warning("Não existem dados para os filtros selecionados.")
 
+st.markdown("""
+### 💡 Interpretação dos resultados
+
+O gráfico permite observar como os indicadores econômicos
+evoluíram entre 2000 e 2024. A comparação entre os países
+possibilita identificar diferenças de comportamento, períodos
+de crescimento ou queda e possíveis oscilações ao longo do tempo.
+
+A interpretação varia conforme o indicador e os países
+selecionados nos filtros.
+""")
+
 # Tabela
 st.subheader("Dados utilizados na análise")
 

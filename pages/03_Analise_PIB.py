@@ -109,6 +109,18 @@ if not df_pib.empty:
 else:
     st.warning("Não existem dados para os filtros selecionados.")
 
+st.markdown("""
+### 💡 Interpretação dos resultados
+
+O PIB permite comparar o tamanho das economias dos países
+ao longo do período analisado. As diferenças entre os valores
+e as variações ao longo dos anos ajudam a identificar o
+crescimento ou a retração da atividade econômica.
+
+É importante considerar que o PIB total representa o tamanho
+da economia, não necessariamente o nível de renda da população.
+""")
+
 # Tabela
 st.subheader("Dados utilizados na análise")
 

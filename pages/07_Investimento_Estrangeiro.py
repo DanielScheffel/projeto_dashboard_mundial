@@ -30,6 +30,8 @@ df_investimento = df[
     )
 ].copy()
 
+df_filtrado = df_investimento.copy()
+
 if not df_investimento.empty:
 
     col1, col2 = st.columns(2)
@@ -107,3 +109,15 @@ if not df_filtrado.empty:
 
 else:
     st.warning("Não existem dados para os filtros selecionados.")
+
+st.markdown("""
+### 💡 Interpretação dos resultados
+
+O investimento estrangeiro direto permite observar a entrada
+de recursos externos nas economias analisadas.
+
+A comparação entre os países ajuda a identificar diferenças
+na atração de investimentos internacionais. Os resultados
+podem apresentar oscilações e valores negativos, que também
+devem ser considerados na análise.
+""")
