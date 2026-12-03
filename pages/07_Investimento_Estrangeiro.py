@@ -86,6 +86,18 @@ if not df_filtrado.empty:
         use_container_width=True
     )
 
+    st.markdown("""
+    ### 💡 Interpretação dos resultados
+
+    O investimento estrangeiro direto permite observar a entrada
+    de recursos externos nas economias analisadas.
+
+    A comparação entre os países ajuda a identificar diferenças
+    na atração de investimentos internacionais. Os resultados
+    podem apresentar oscilações e valores negativos, que também
+    devem ser considerados na análise.
+    """)
+
     st.subheader("Dados utilizados na análise")
 
     st.dataframe(
@@ -96,15 +108,3 @@ if not df_filtrado.empty:
 
 else:
     st.warning("Não existem dados para os filtros selecionados.")
-
-st.markdown("""
-### 💡 Interpretação dos resultados
-
-O investimento estrangeiro direto permite observar a entrada
-de recursos externos nas economias analisadas.
-
-A comparação entre os países ajuda a identificar diferenças
-na atração de investimentos internacionais. Os resultados
-podem apresentar oscilações e valores negativos, que também
-devem ser considerados na análise.
-""")
